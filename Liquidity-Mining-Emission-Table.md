@@ -1,7 +1,5 @@
 ## Liquidity Mining Emission Table
 
-![](https://media.discordapp.net/attachments/815927839572099085/817681924897112094/unknown.png)  
-
 ### $INX Emission Table: 260 weeks, 349999999.937613 $INX  
 
 |	Week	|	% of max supply	|	Distributed	|	Total Supply	|	% of total supply	|
@@ -266,3 +264,6 @@
 |	258	|	0.217697%	|	761941.161785 	|	348485248.716927 	|	99.567214%	|
 |	259	|	0.216827%	|	758893.397138 	|	349244142.114064 	|	99.784041%	|
 |	260	|	0.215959%	|	755857.823549 	|	349999999.937613 	|	100.000000%	|
+
+![](https://media.discordapp.net/attachments/815927839572099085/817681924897112094/unknown.png)  
+
