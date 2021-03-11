@@ -39,7 +39,7 @@ Check the emission table for details: https://github.com/allinxproject/wiki/wiki
 
  Strategy
  - 18% of DEX transaction fees will be used to buy back $INX. The creator of DEX trading pairs can customize transaction fees up to 5%. The creator of a trading pair can get 2% of the transaction fees of the trading pair.
- - 20% of yield farming revenue will be used to buy back $INX.
+ - 40% of yield farming revenue will be used to buy back $INX.
  - Using IDO module to launch a Dapp project consumes 10,000 $INX.
  - 20% of aggregate transaction revenue will be used to buy back $INX.
  - Gas of INX Chain is $INX.
