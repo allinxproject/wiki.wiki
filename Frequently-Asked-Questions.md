@@ -1,2 +1,43 @@
-What is the background of TYCO company?
+## What is the background of TYCO company?
 TYCO (TYCO FINTECH TECHNOLOGY PTY LTD) is a financial company focusing on crypto-assets investment jointly established in Australia by four fund managers and a group of IT gurus in 2016. The annualized return rate of traditional fund products can reach 8%-12%, while crypto-assets’ annualized return rate can reach 20%-60%. Therefore, Helping customers achieve wealth growth by providing them with the crypto-assets product is TYCO's mission.
+
+## What is the difference between ALLINX and other DeFi projects?
+We have a deep understanding of the financial logic and technical logic of DeFi. ALLINX is a comprehensive crypto-assets investment and wealth management platform integrating various high-quality DeFi products and technologies. The core competitiveness of ALLINX is to keep up with industry trends and continue to provide stable and high-yield financial products. ALLINX is the best DeFi aggregator.
+
+## How to ensure the security of assets on the ALLINX platform?
+Professional security companies will audit our financial products (smart contracts), and our colleagues in the security department are also experienced security experts in the industry. Besides, we will purchase insurance products such as the Conver protocol to reduce losses in extreme situations. Ensuring asset safety is continuous work, and TYCO has invested heavily in this area.
+
+## How does ALLINX gain the favor of customers?
+Compared with traditional financial products, DeFi products have transparent data and free access to funds. Therefore, continuing to provide customers with stable wealth management products and helping customers achieve wealth growth is the only way to gain customer recognition. "Talk is cheap. Show custoemrs the product."
+
+## What is the IDO module of ALLINX?
+DeFi provides a more convenient financing way for entrepreneurs, but it takes an experienced technical team to launch a DeFi project. We deliver IDO module to reduce entrepreneurs' early investment, allowing users to launch their own DeFi project by clicking around on the web page. IDO solves team's technology cost investment in the early stage and accelerates the eco-system growth of ALLINX. In the later stage, we will also add the "algorithm stable coin" module to IDO.  
+
+## What do you think of the $INX token?
+If you think of ALLINX as a fund company, then $INX is the company's stock. If ALLINX wealth management products continue to achieve wealth growth for customers, then the value of $INX will grow through a reasonably set economic model. $INX is a long-term investment product, not a short-term arbitrage tool. Customers and ecosystem participants can get $INX. In summary, the ALLINX platform's financial products are the core of the project, and $INX is a successful accessory of the ALLINX platform.
+
+## How to prevent $INX from being manipulated?
+All the distribution and transactions of $INX records are available on the chain. In terms of mechanism, we will use some strategies to control short-term malicious market manipulation. For example, we set a high tax on mine and sell behavior, and we will use the mine and sell tax to incentivize the ecology. Later, we will enable the $INX withdrawal tax, and customers can withdraw the $INX only after paying the withdrawal tax. For example, if customers want to withdraw 10 $INX, they need to pay USDC equal to the value of 5 $INX. The withdrawal tax will be put into the repurchase funds pool. Under certain conditions, the repurchase mechanism will be triggered, and the funds will buy back $INX.
+
+## Why does ALLINX platform develop wallet and L2 solution?
+We have a large professional technical team. Our main purpose to devleop wallet and L2 solution is to increase financial returns, expand financial products, lower customer investment barriers, and provide customers with a better one-stop wealthy management experience.
+
+## What is deposit and withdrawal tax?
+1. If you have deposited crypto assets in Vaults, the fee/tax for early withdrawal within 24 hours is 10%. The purpose is to prevent hackers from attacking. Let's take an example: Bob deposits 10,000 USDT at 08:00 on January 1st. If Bob withdraws before 08:00 on January 2nd, Bob needs to pay 10% tax and only get back $9,000. Suppose Bob deposits 8000 USDT at 08:00 on January 1st. And deposits 2000 USDT at 20:00 on January 1st; if Bob withdraws before 20:00 on January 2nd, he needs to pay 10% tax and only get back $9000. Therefore, the 24-hour time limit is calculated from the last time Bob made a deposit.
+2. If you early withdraw mined $INX, you need to pay 40% tax. This is mainly to prevent malicious "mine and sell." The current limit time is 7 days, 5 days mechanism. Let's take an example. If Bob stakes the LP token at 08:00 on January 1st, he will receive $INX from that moment, and 7 days mechanism is triggered. If Bob withdraws $INX before 08:00 on January 8th, he will pay 40% tax. If Bob withdraws $INX at 08:00 on January 11, there will be no 40% withdrawal tax. After the withdrawal, the time will be reset, and the 7-day limit will be reduced to the 5-day limit. That is, if Bob Withdraws $INX before 08:00 on January 16, he will pay 40% tax, and so on.
+
+## How is $INX distributed?
+ALLINX is a DeFi platform that is an integration of 5 independent projects, all of which use $INX as a common token.
+1. The total amount of $INX is 1 billion. DEX projects and yield aggregator (Vaults) projects account for 30%, and Dev team rewards account for 5% (simultaneously releasing with Minning). The $INX distribution will be completed in 260 weeks, and the emission plan can be viewed on github (https://github.com/allinxproject/wiki/wiki/Liquidity-Mining-Emission-Table
+). We recommend that community members have a better understanding of the emission plan. For example, according to the emission table, in the 12th week, the circulation supply of $INX will be 45 million.
+2. In addition to the 35% , we have made the following arrangements for the use of tokens:
+ - 9% for seed investors 
+ - 1% for initial liquidity 
+ - 5% for Gov Fund (security audit, insurance fund and others)
+ - Valuts v2, lending and crowdpooling online, unlock 15% (usage is not decided yet)
+ - Multi-chain wallet online, unlock 10% (usage is not decided yet) 
+ - Cross-chain aggregate transaction online, unlock 10% (usage is not decided yet)
+ - INX L2 Chian online, unlock 15% (usage is not decided yet)
+Considering that INX's goal is to become the best DeFi platform on BSC, we decided to temporarily lock the tokens that should have been distributed (9% for seed investors, 1% for initial liquidity). In the future, we will inform the community in advance of how to use these locked tokens according to the project's progress.
+The 260-week emission schedule and the decision to temporarily lock in tokens represent our determination to complete the project's goals through hard work and give community supporters confidence. Our commitments will be shown to the community in the blockchain industry through products and information on the chain.
+
