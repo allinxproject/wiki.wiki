@@ -37,7 +37,8 @@ ALLINX is a DeFi platform that is an integration of 5 independent projects, all 
  - Valuts v2, lending and crowdpooling online, unlock 15% (usage is not decided yet)
  - Multi-chain wallet online, unlock 10% (usage is not decided yet) 
  - Cross-chain aggregate transaction online, unlock 10% (usage is not decided yet)
- - INX L2 Chian online, unlock 15% (usage is not decided yet)
+ - INX L2 Chian online, unlock 15% (usage is not decided yet)  
+
 Considering that INX's goal is to become the best DeFi platform on BSC, we decided to temporarily lock the tokens that should have been distributed (9% for seed investors, 1% for initial liquidity). In the future, we will inform the community in advance of how to use these locked tokens according to the project's progress.
 The 260-week emission schedule and the decision to temporarily lock in tokens represent our determination to complete the project's goals through hard work and give community supporters confidence. Our commitments will be shown to the community in the blockchain industry through products and information on the chain.
 
