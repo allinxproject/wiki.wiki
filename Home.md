@@ -52,6 +52,6 @@ Check the emission table for details: https://github.com/allinxproject/wiki/wiki
 3. Complete aggregate transaction development. Automatically aggregate DEX on ETH, BSC, HECO, OKT, and SOL chains to provide the best transaction price and slippage.
 4. Deliver INX Chain. INX Chain is ETH Layer 2 solution, providing a more decentralized and robust network framework. Cross-chain capability with ETH, BSC, HECO, OKT is realized through the isomorphic cross-chain method and be natively integrated into the CUCKOO wallet. CUCKOO will serve as an entrance to connect DEX, aggregate transactions, machine gun pools, and various cross-chain transactions in terms of user experience.
 INX Chian mainly solves the following problems: 
- - Decentralization is the foundation of security.  BSC and HECO's DPOS consensus model is too centralized and not open enough.
+ - Decentralization is the foundation of security.  BSC and HECO's DPoS consensus model is too centralized and not open enough.
  - The databases of ETH 2.0 projects occupy too much disk space for a user to run full nodes. 
  - ETH2.0 transaction sequence can be controlled by miners or nodes for malicious DeFi arbitrage
