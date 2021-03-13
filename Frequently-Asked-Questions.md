@@ -4,6 +4,9 @@ TYCO (TYCO FINTECH TECHNOLOGY PTY LTD) is a financial company focusing on crypto
 ## What is the difference between ALLINX and other DeFi projects?
 We have a deep understanding of the financial logic and technical logic of DeFi. ALLINX is a comprehensive crypto-assets investment and wealth management platform integrating various high-quality DeFi products and technologies. The core competitiveness of ALLINX is to keep up with industry trends and continue to provide stable and high-yield financial products. ALLINX is the best DeFi aggregator.
 
+## How does ALLINX gain the favor of customers?
+Compared with traditional financial products, DeFi products have transparent data and free access to funds. Therefore, continuing to provide customers with stable wealth management products and helping customers achieve wealth growth is the only way to gain customer recognition. "Talk is cheap. Show custoemrs the product."
+
 ## How to ensure the security of assets on the ALLINX platform?
 Professional security companies will audit our financial products (smart contracts), and our colleagues in the security department are also experienced security experts in the industry. Besides, we will purchase insurance products such as the Cover protocol to reduce losses in extreme situations. Ensuring asset safety is continuous work, and TYCO has invested heavily in this area.
 100% security does not exist. Network security is a global problem. If you have some knowledge of security technology, you can understand that the following design principles are far more secure than other contractual deployment scenarios: 
@@ -30,11 +33,13 @@ Note:
 (b) X2 and X3 without recipients will be destroyed directly.  
 (c) For ease of understanding, Peter only sees his own mined $INX X1 in ALLINX.  
 
-## How does ALLINX gain the favor of customers?
-Compared with traditional financial products, DeFi products have transparent data and free access to funds. Therefore, continuing to provide customers with stable wealth management products and helping customers achieve wealth growth is the only way to gain customer recognition. "Talk is cheap. Show custoemrs the product."
-
 ## What is the IDO module of ALLINX?
 DeFi provides a more convenient financing way for entrepreneurs, but it takes an experienced technical team to launch a DeFi project. We deliver IDO module to reduce entrepreneurs' early investment, allowing users to launch their own DeFi project by clicking around on the web page. IDO solves team's technology cost investment in the early stage and accelerates the eco-system growth of ALLINX. In the later stage, we will also add the "algorithm stable coin" module to IDO.  
+
+## Why does ALLINX deploy its own DEX and not use other DEX?  
+ALLINX is a one-stop DeFi platform, and DEX has a strategic role. First of all, It will be more convenient and safe for our customers to use the platform's own DEX. Secondly, It is more convenient for entrepreneurs who use the IDO tool suite to use INX DEX to trade their tokens (INX DEX supports custom transaction fees).  
+We encourage trading at INX DEX. For trading pairs with more than 1,000 active users and a daily transaction value of more than $200,000, we will enable INX mining for that token.  
+We hope that ALLINX DEX will become a famous DEX on BSC. 
 
 ## What do you think of the $INX token?
 If you think of ALLINX as a fund company, then $INX is the company's stock. If ALLINX wealth management products continue to achieve wealth growth for customers, then the value of $INX will grow through a reasonably set economic model. $INX is a long-term investment product, not a short-term arbitrage tool. Customers and ecosystem participants can get $INX. In summary, the ALLINX platform's financial products are the core of the project, and $INX is a successful accessory of the ALLINX platform.
