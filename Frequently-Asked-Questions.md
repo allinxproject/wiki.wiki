@@ -4,6 +4,22 @@ TYCO (TYCO FINTECH TECHNOLOGY PTY LTD) is a financial company focusing on crypto
 ## What is the difference between ALLINX and other DeFi projects?
 We have a deep understanding of the financial logic and technical logic of DeFi. ALLINX is a comprehensive crypto-assets investment and wealth management platform integrating various high-quality DeFi products and technologies. The core competitiveness of ALLINX is to keep up with industry trends and continue to provide stable and high-yield financial products. ALLINX is the best DeFi aggregator.
 
+## How does ALLINX Finance Referral work?
+ALLINX Finance (INX)"Referral" is a reward program for referring people to INX.
+If ALLINX Finance is regarded as a mutual fund, then our products need someone to sell. Referral rewards can be regarded as rewards for salespersons. We use an example to explain how Referral rewards work:
+1. To become a salesperson, you first need to spend BNB to buy your sales link in the "Referral" tab through INX Dapp. In our example, we define the sales link as "sales-link."
+2. Bob thinks the ALLIUNX product is good and recommends it to Alice. If Alice uses Bob's "sales-link" to do on-chain operations at the ALLINX platform, Alice's wallet address is linked to Bob's Level 1 user. If Alice successfully recommends his friend Peter to use the ALLINX product, Peter's wallet address is linked to Bob's Level 2 user.
+3. If Peter stakes BNB to mine $INX in ALLIUNX, assuming that the amount of $INX mined by Peter is X, then X is divided into four parts: X1, X2, X3, and X4
+- X1 = 85% * X, this is the $INX that Peter will get.
+- X2 = 7% * X, this is the commission to Alice.
+- X3 = 3% * X, this is the commission to Bob.
+- X4 = 5% * X, this is Dev team rewards. (5% of the $INX is for development fund, simultaneously releasing with mining). 
+ 
+Note:  
+(a) Peter can only get X1, not X2, X3, X4.  
+(b) X2 and X3 without recipients will be destroyed directly.  
+(c) For ease of understanding, Peter only sees his own income X1 in ALLINX.  
+
 ## How to ensure the security of assets on the ALLINX platform?
 Professional security companies will audit our financial products (smart contracts), and our colleagues in the security department are also experienced security experts in the industry. Besides, we will purchase insurance products such as the Cover protocol to reduce losses in extreme situations. Ensuring asset safety is continuous work, and TYCO has invested heavily in this area.
 
