@@ -4,6 +4,10 @@ TYCO (TYCO FINTECH TECHNOLOGY PTY LTD) is a financial company focusing on crypto
 ## What is the difference between ALLINX and other DeFi projects?
 We have a deep understanding of the financial logic and technical logic of DeFi. ALLINX is a comprehensive crypto-assets investment and wealth management platform integrating various high-quality DeFi products and technologies. The core competitiveness of ALLINX is to keep up with industry trends and continue to provide stable and high-yield financial products. ALLINX is the best DeFi aggregator.
 
+## How to ensure the security of assets on the ALLINX platform?
+Professional security companies will audit our financial products (smart contracts), and our colleagues in the security department are also experienced security experts in the industry. Besides, we will purchase insurance products such as the Cover protocol to reduce losses in extreme situations. Ensuring asset safety is continuous work, and TYCO has invested heavily in this area.
+
+
 ## How does ALLINX Finance Referral work?
 ALLINX Finance (INX)"Referral" is a reward program for referring people to INX.
 If ALLINX Finance is regarded as a mutual fund, then our products need brokers. Referral rewards can be regarded as rewards for brokers. We use an example to explain how Referral rewards work:  
@@ -19,9 +23,6 @@ Note:
 (a) Peter can only get X1, not X2, X3, X4.  
 (b) X2 and X3 without recipients will be destroyed directly.  
 (c) For ease of understanding, Peter only sees his own mined $INX X1 in ALLINX.  
-
-## How to ensure the security of assets on the ALLINX platform?
-Professional security companies will audit our financial products (smart contracts), and our colleagues in the security department are also experienced security experts in the industry. Besides, we will purchase insurance products such as the Cover protocol to reduce losses in extreme situations. Ensuring asset safety is continuous work, and TYCO has invested heavily in this area.
 
 ## How does ALLINX gain the favor of customers?
 Compared with traditional financial products, DeFi products have transparent data and free access to funds. Therefore, continuing to provide customers with stable wealth management products and helping customers achieve wealth growth is the only way to gain customer recognition. "Talk is cheap. Show custoemrs the product."
