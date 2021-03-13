@@ -6,8 +6,8 @@ We have a deep understanding of the financial logic and technical logic of DeFi.
 
 ## How does ALLINX Finance Referral work?
 ALLINX Finance (INX)"Referral" is a reward program for referring people to INX.
-If ALLINX Finance is regarded as a mutual fund, then our products need someone to sell. Referral rewards can be regarded as rewards for salespersons. We use an example to explain how Referral rewards work:
-1. To become a salesperson, you first need to spend BNB to buy your sales link in the "Referral" tab through INX Dapp. In our example, we define the sales link as "sales-link."
+If ALLINX Finance is regarded as a mutual fund, then our products need brokers. Referral rewards can be regarded as rewards for brokers. We use an example to explain how Referral rewards work:  
+1. To become a broker, you first need to spend BNB to buy your broker  link in the "Referral" tab through INX Dapp. In our example, we define the sales link as "broker-link."  
 2. Bob thinks the ALLIUNX product is good and recommends it to Alice. If Alice uses Bob's "sales-link" to do on-chain operations at the ALLINX platform, Alice's wallet address is linked to Bob's Level 1 user. If Alice successfully recommends his friend Peter to use the ALLINX product, Peter's wallet address is linked to Bob's Level 2 user.
 3. If Peter stakes BNB to mine $INX in ALLIUNX, assuming that the amount of $INX mined by Peter is X, then X is divided into four parts: X1, X2, X3, and X4
 - X1 = 85% * X, this is the $INX that Peter will get.
