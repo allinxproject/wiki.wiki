@@ -18,7 +18,7 @@ If ALLINX Finance is regarded as a mutual fund, then our products need someone t
 Note:  
 (a) Peter can only get X1, not X2, X3, X4.  
 (b) X2 and X3 without recipients will be destroyed directly.  
-(c) For ease of understanding, Peter only sees his own income X1 in ALLINX.  
+(c) For ease of understanding, Peter only sees his own mined $INX X1 in ALLINX.  
 
 ## How to ensure the security of assets on the ALLINX platform?
 Professional security companies will audit our financial products (smart contracts), and our colleagues in the security department are also experienced security experts in the industry. Besides, we will purchase insurance products such as the Cover protocol to reduce losses in extreme situations. Ensuring asset safety is continuous work, and TYCO has invested heavily in this area.
