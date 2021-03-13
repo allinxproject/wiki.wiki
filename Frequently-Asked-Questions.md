@@ -6,6 +6,12 @@ We have a deep understanding of the financial logic and technical logic of DeFi.
 
 ## How to ensure the security of assets on the ALLINX platform?
 Professional security companies will audit our financial products (smart contracts), and our colleagues in the security department are also experienced security experts in the industry. Besides, we will purchase insurance products such as the Cover protocol to reduce losses in extreme situations. Ensuring asset safety is continuous work, and TYCO has invested heavily in this area.
+100% security does not exist. Network security is a global problem. If you have some knowledge of security technology, you can understand that the following design principles are far more secure than other contractual deployment scenarios: 
+1. Adopt multiple rules to deny smart contract access.
+2. Newly minted itoken can only be traded from the next block.
+3. Earn permission is only for administrators.
+4. Withdrawing funds in 24 hours will be charged 10% tax.
+5. Strategic contracts strictly control permissions and slippage.  
 
 
 ## How does ALLINX Finance Referral work?
