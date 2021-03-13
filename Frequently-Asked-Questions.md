@@ -31,8 +31,8 @@ ALLINX is a DeFi platform that is an integration of 5 independent projects, all 
 1. The total amount of $INX is 1 billion. DEX projects and yield aggregator (Vaults) projects account for 30%, and Dev team rewards account for 5% (simultaneously releasing with Minning). The $INX distribution will be completed in 260 weeks, and the emission plan can be viewed on github (https://github.com/allinxproject/wiki/wiki/Liquidity-Mining-Emission-Table
 ). We recommend that community members have a better understanding of the emission plan. For example, according to the emission table, in the 12th week, the circulation supply of $INX will be 45 million.
 2. In addition to the 35% , we have made the following arrangements for the use of tokens:
- - 9% for seed investors 
- - 1% for initial liquidity 
+ - 9% for seed investors (locked)
+ - 1% for initial liquidity (locked)
  - 5% for Gov Fund (security audit, insurance fund and others)
  - Valuts v2, lending and crowdpooling online, unlock 15% (usage is not decided yet)
  - Multi-chain wallet online, unlock 10% (usage is not decided yet) 
