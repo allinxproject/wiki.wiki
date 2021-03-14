@@ -1,3 +1,20 @@
+## Index
+
+* [What is the background of TYCO company?](#what-is-the-background-of-tyco-company)
+* [What is the difference between ALLINX and other DeFi projects?](#what-is-the-difference-between-allinx-and-other-defi-projects)
+* [How does ALLINX gain the favor of customers?](#how-does-allinx-gain-the-favor-of-customers)
+* [How to ensure the security of assets on the ALLINX platform?](#how-to-ensure-the-security-of-assets-on-the-allinx-platform)
+* [How does ALLINX Finance Referral work?](#how-does-allinx-finance-referral-work)
+* [What is the IDO module of ALLINX?](#what-is-the-ido-module-of-allinx)
+* [Why does ALLINX deploy its own DEX and not use other DEX?](#why-does-allinx-deploy-its-own-dex-and-not-use-other-dex)
+* [What do you think of the $INX token?](#what-do-you-think-of-the-inx-token)
+* [How to prevent $INX from being manipulated?](#how-to-prevent-inx-from-being-manipulated)
+* [Why does ALLINX platform develop wallet and L2 solution?](#why-does-allinx-platform-develop-wallet-and-l2-solution)
+* [When will ALLINX's Vaults profits be distributed?](#when-will-allinxs-vaults-profits-be-distributed)
+* [What is deposit and withdrawal tax?](#what-is-deposit-and-withdrawal-tax)
+* [How is $INX distributed?](#how-is-inx-distributed)
+
+
 ## What is the background of TYCO company?
 TYCO (TYCO FINTECH TECHNOLOGY PTY LTD) is a financial company focusing on crypto-assets investment jointly established in Australia by four fund managers and a group of IT gurus in 2016. The annualized return rate of traditional fund products can reach 8%-12%, while crypto-assets’ annualized return rate can reach 20%-60%. Therefore, Helping customers achieve wealth growth by providing them with the crypto-assets product is TYCO's mission.
 
