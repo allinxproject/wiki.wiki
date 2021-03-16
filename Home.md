@@ -14,20 +14,23 @@ Telegram: https://t.me/allinxproject
 
 ## ALLINX TOKEN:
 $INX is the governance token for all ALLINX Finance products. The max supply of 1,000,000,000 $INX tokens will be distributed:
- - 9% for seed investors (pending, locked )
- - 1% for initial liquidity (pending, locked)
- - 5% for Gov Fund (security audit, insurance fund and others)
- - 5% for Dev team reward (simultaneously releasing with mining)
- - 30% for Vaults and liquidity provider (260 weeks for 350M $INX)
- - Valuts v2, lending and crowdpooling online, unlock 15% (usage is not decided yet)
- - Multi-chain wallet online, unlock 10% (usage is not decided yet) 
- - Cross-chain aggregate transaction online, unlock 10% (usage is not decided yet)
- - INX L2 Chian online, unlock 15% (usage is not decided yet)
+
+- 9% for seed investors and 1% for initial liquidity
+- 5% for Gov Fund (simultaneously releasing with mining)
+- Valuts v2, lending and crowdpooling online, unlock 15%
+- Multi-chain wallet online, unlock 10%
+- Cross-chain aggregate transaction online, unlock 10%
+- INX L2 Chian online, unlock 15%
+- 30% for Vaults and liquidity provider (260 weeks for 350M $INX, please check Liquidity Mining Emission Table for more information)
 
 Note: 
- - Locked $INX token will be destroyed if the project doesn't meet the unlock requirement.
- - Considering "30% for Vaults and liquidity provider", 30% will be higher once $INX token unlocked.
+1. Gov Fund includes project development and operation cost.
+2. Locked $INX token will be destroyed if the project doesn't meet the unlock requirement.
+3. Once $INX unlocked, project team will inform community the details.
+4. Considering "30% for Vaults and liquidity provider", 30% will be higher once $INX token unlocked.
 
+For premine wallet address:
+Check $INX Token - Premine Wallet Information for details: https://github.com/allinxproject/wiki/wiki/%24INX-Token---Premine-Wallet-Information 
 For Vaults and liquidity mining: 
 Check the emission table for details: https://github.com/allinxproject/wiki/wiki/Liquidity-Mining-Emission-Table
 
