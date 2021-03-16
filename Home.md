@@ -29,12 +29,12 @@ Note:
 3. Once $INX unlocked, project team will inform community the details.
 4. Considering "30% for Vaults and liquidity provider", 30% will be higher once $INX token unlocked.
 
-For premine wallet address:
+For premine wallet address:  
 Check $INX Token - Premine Wallet Information for details: https://github.com/allinxproject/wiki/wiki/%24INX-Token---Premine-Wallet-Information 
-For Vaults and liquidity mining: 
-Check the emission table for details: https://github.com/allinxproject/wiki/wiki/Liquidity-Mining-Emission-Table
+For Vaults and liquidity mining:   
+Check the emission table for details: https://github.com/allinxproject/wiki/wiki/Liquidity-Mining-Emission-Table  
 
-## $INX Tokenmics:
+## $INX Tokenmics: 
  Principle
  - Value of $INX comes from the value of ALLINX Finance itself rather than the inflated value of liquidity mining.
  - Value of ALLINX Finance comes from the products that help customers achieve profitable growth in an era of heightened customer expectations and nontraditional market entrants.
