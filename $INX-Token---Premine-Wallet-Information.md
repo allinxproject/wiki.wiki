@@ -1,10 +1,6 @@
 ## $INX Token - Premine Wallet Information
 
-### ALLINX Finance (INX) is a DeFi platform that is an integration of 5 independent projects. $INX is a Governance Token for all ALLINX products.
-
-
-
-The max supply of 1,000,000,000 $INX tokens will be distributed:
+ALLINX Finance (INX) is a DeFi platform that is an integration of 5 independent projects. $INX is a Governance Token for all ALLINX products. The max supply of 1,000,000,000 $INX tokens will be distributed:
 
 
 
