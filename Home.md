@@ -30,7 +30,8 @@ Note:
 4. Considering "30% for Vaults and liquidity provider", 30% will be higher once $INX token unlocked.
 
 For premine wallet address:  
-Check $INX Token - Premine Wallet Information for details: https://github.com/allinxproject/wiki/wiki/%24INX-Token---Premine-Wallet-Information 
+Check $INX Token - Premine Wallet Information for details: https://github.com/allinxproject/wiki/wiki/%24INX-Token---Premine-Wallet-Information  
+
 For Vaults and liquidity mining:   
 Check the emission table for details: https://github.com/allinxproject/wiki/wiki/Liquidity-Mining-Emission-Table  
 
