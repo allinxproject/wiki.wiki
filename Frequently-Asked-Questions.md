@@ -76,17 +76,18 @@ ALLINX Vaults are pools of funds following certain strategies, which attempt to 
 
 ## How is $INX distributed?
 ALLINX is a DeFi platform that is an integration of 5 independent projects, all of which use $INX as a common token.
-1. The total amount of $INX is 1 billion. DEX projects and yield aggregator (Vaults) projects account for 30%, and Dev team rewards account for 5% (simultaneously releasing with Minning). The $INX distribution will be completed in 260 weeks, and the emission plan can be viewed on github (https://github.com/allinxproject/wiki/wiki/Liquidity-Mining-Emission-Table
-). We recommend that community members have a better understanding of the emission plan. For example, according to the emission table, in the 12th week, the circulation supply of $INX will be 45 million.
-2. In addition to the 35% , we have made the following arrangements for the use of tokens:
- - 9% for seed investors (locked)
- - 1% for initial liquidity (locked)
- - 5% for Gov Fund (security audit, insurance fund and others)
- - Valuts v2, lending and crowdpooling online, unlock 15% (usage is not decided yet)
- - Multi-chain wallet online, unlock 10% (usage is not decided yet) 
- - Cross-chain aggregate transaction online, unlock 10% (usage is not decided yet)
- - INX L2 Chian online, unlock 15% (usage is not decided yet)  
 
-Considering that INX's goal is to become the best DeFi platform on BSC, we decided to temporarily lock the tokens that should have been distributed (9% for seed investors, 1% for initial liquidity). In the future, we will inform the community in advance of how to use these locked tokens according to the project's progress.
+1. The total amount of $INX is 1 billion. DEX projects and yield aggregator (Vaults) projects account for 30%, and Gov fund account for 5% (simultaneously releasing with Minning). The $INX distribution will be completed in 260 weeks, and the emission plan can be viewed on github (https://github.com/allinxproject/wiki/wiki/Liquidity-Mining-Emission-Table). We recommend that community members have a better understanding of the emission plan. For example, according to the emission table, in the 12th week, the circulation supply of $INX will be 45 million.
+
+2. In addition to the 35% , we have made the following arrangements for the use of tokens:
+
+  * 9% for seed investors and 1% for initial liquidity
+  * 5% for Gov Fund (simultaneously releasing with mining)
+  * Valuts v2, lending and crowdpooling online, unlock 15%
+  * Multi-chain wallet online, unlock 10%
+  * Cross-chain aggregate transaction online, unlock 10%
+  * INX L2 Chian online, unlock 15%
+ 
+Considering that INX's goal is to become the best DeFi platform on BSC, we decided to temporarily lock the tokens that should have been distributed (9% for seed investors, 1% for initial liquidity). In the future, we will inform the community in advance of how to use these locked tokens according to the project's progress. Please check [$INX Token Premine Wallet Information](https://github.com/allinxproject/wiki/wiki/$INX-Token---Premine-Wallet-Information) for wallet information.
 The 260-week emission schedule and the decision to temporarily lock in tokens represent our determination to complete the project's goals through hard work and give community supporters confidence. Our commitments will be shown to the community in the blockchain industry through products and information on the chain.
 
