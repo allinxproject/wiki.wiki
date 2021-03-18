@@ -34,7 +34,7 @@ ALLINX Finance (INX) is a DeFi platform that is an integration of 5 independent 
 |Wallet A | 0x1C2680bAA6e363EAA2221d2A4f202fb1BacAcdD5 |
 |Wallet B | 0x5D11DaD5373511a625B1d99E219Ec6711932F3B5 |
 |Wallet C | 0x056E7E9f887a29B81b23C94C7CE7d447E25f8826 |
-|Wallet D | 0x5b58D94a3BcD7D67B4c1340D5e7D6Bc323472192 |
+|Wallet D **[Destroyed]**| 0x5b58D94a3BcD7D67B4c1340D5e7D6Bc323472192 |
 |Wallet E | 0x9589aFd745136D8C9046547f4E9de7AD36764DcB |
 |Wallet F | 0x58f8930DD4D1a8be7CC6aD76589A438c7CadC5bC |
 
@@ -49,3 +49,4 @@ ALLINX Finance (INX) is a DeFi platform that is an integration of 5 independent 
  2. Locked $INX token will be destroyed if the project doesn't meet the unlock requirement.
  3. Once $INX unlocked, project team will inform community the details.
  4. Considering "30% for Vaults and liquidity provider", 30% will be higher once $INX token unlocked.
+ 5. We decided to destroy 10% of the $INX tokens belonging to the wallet project. The wallet project will use the IDO tool kit to issue new governance tokens.
