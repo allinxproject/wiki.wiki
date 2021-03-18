@@ -18,7 +18,7 @@ $INX is the governance token for all ALLINX Finance products. The max supply of 
 - 9% for seed investors and 1% for initial liquidity
 - 5% for Gov Fund (simultaneously releasing with mining)
 - Valuts v2, lending and crowdpooling online, unlock 15%
-- Multi-chain wallet online, unlock 10%
+- Multi-chain wallet online, unlock 10% (Destroyed, We decided to destroy 10% of the $INX tokens belonging to the wallet project. The wallet project will use the IDO tool kit to issue new governance tokens.)
 - Cross-chain aggregate transaction online, unlock 10%
 - INX L2 Chian online, unlock 15%
 - 30% for Vaults and liquidity provider (260 weeks for 350M $INX, please check Liquidity Mining Emission Table for more information)
