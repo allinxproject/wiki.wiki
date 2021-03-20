@@ -43,7 +43,7 @@ If ALLINX Finance is regarded as a mutual fund, then our products need brokers. 
 - X1 = 85% * X, this is the $INX that Peter will get.
 - X2 = 7% * X, this is the commission to Alice.
 - X3 = 3% * X, this is the commission to Bob.
-- X4 = 5% * X, this is Dev team rewards. (5% of the $INX is for development fund, simultaneously releasing with mining). 
+- X4 = 5% * X, this is the Gov fund. (5% of the $INX is for Gov fund, simultaneously releasing with mining). 
  
 Note:  
 (a) Peter can only get X1, not X2, X3, X4.  
