@@ -52,7 +52,7 @@ Check the emission table for details: https://github.com/allinxproject/wiki/wiki
 
 ## Development Plan:
 1. Launch ALLINX Finance platform with DEX, yield farming, lending, and IDO, bringing sustained profit to the ALLINX project. IDO is a customized DeFi APP toolkit developed by the ALLINX team to let users launch a DeFi project without coding.
-2. Release CUCKOO decentralized multi-chain wallet. The wallet will support popular public chains and tokens. New public chains such as HECO, BSC, and OKT, which have many community users, will also be integrated. The wallet will have the flash loan, wealth management, aggregate transactions, and other services in the future.
+2. Release Kangaroo decentralized multi-chain wallet. The wallet will support popular public chains and tokens. New public chains such as HECO, BSC, and OKT, which have many community users, will also be integrated. The wallet will have the flash loan, wealth management, aggregate transactions, and other services in the future.
 3. Complete aggregate transaction development. Automatically aggregate DEX on ETH, BSC, HECO, OKT, and SOL chains to provide the best transaction price and slippage.
 4. Deliver INX Chain. INX Chain is ETH Layer 2 solution, providing a more decentralized and robust network framework. Cross-chain capability with ETH, BSC, HECO, OKT is realized through the isomorphic cross-chain method and be natively integrated into the CUCKOO wallet. CUCKOO will serve as an entrance to connect DEX, aggregate transactions, machine gun pools, and various cross-chain transactions in terms of user experience.
 INX Chian mainly solves the following problems: 
