@@ -4,7 +4,7 @@ For $INX Emission Table, please check [Liquidity Mining Emission Table](https://
 
 ### INDEX
 
-[WEEK 1](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-1)  [WEEK 2](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-2)  [WEEK 3](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-3)
+[WEEK 1](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-1) | [WEEK 2](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-2) | [WEEK 3](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-3)
 
 ### WEEK 1
 
