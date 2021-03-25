@@ -60,4 +60,4 @@ Note: Parameters will be adjusted as the project progresses
 INX Chian mainly solves the following problems: 
  - Decentralization is the foundation of security.  BSC and HECO's DPoS consensus model is too centralized and not open enough.
  - The databases of ETH 2.0 projects occupy too much disk space for a user to run full nodes. 
- - ETH2.0 transaction sequence can be controlled by miners or nodes for malicious DeFi arbitrage
+ - ETH2.0 transaction sequence can be controlled by miners or nodes for malicious DeFi arbitrage.
