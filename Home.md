@@ -3,7 +3,7 @@
 ![](https://cdn.discordapp.com/attachments/815927839572099085/817689479304183838/logo.85cb09cc.png)
 
 ## About ALLINX Project
-The ALLINX project is a DeFi project launched by TYCO in 2021. The ALLINX project is an open, efficient, safe, and customizable one-stop DeFi platform for customers. Besides basic DeFi functions such as DEX, assets, lending, payment, and derivatives, ALLINX also delivers multi-chain wallet, cross-chain aggregate transaction, and a high-performance decentralized side chain (INX) that support popular public chain assets swap to our customers. At the same time, ALLINX provides customers with a one-stop DeFi supermarket, which helps them customize DeFi projects more easily.  
+The ALLINX, launched by TYCO in 2021, is an open, efficient, safe, and customizable one-stop DeFi platform for customers. Besides basic DeFi functions such as DEX, vaults, lending, payment, and derivatives, ALLINX also delivers multi-chain wallet, cross-chain aggregate transaction, and a high-performance decentralized side chain (INX) that support popular public chain assets swap to our customers. At the same time, ALLINX provides customers with a one-stop DeFi supermarket, which helps them customize DeFi projects more easily.    
 
 ## Social Media:
 Twitter: https://twitter.com/allinxproject  
@@ -37,18 +37,20 @@ Check the emission table for details: https://github.com/allinxproject/wiki/wiki
 
 ## $INX Tokenmics: 
  Principle
- - Value of $INX comes from the value of ALLINX Finance itself rather than the inflated value of liquidity mining.
- - Value of ALLINX Finance comes from the products that help customers achieve profitable growth in an era of heightened customer expectations and nontraditional market entrants.
- - Make speculators' returns low and long-term investors' returns high.
+- Value of $INX comes from the value of ALLINX Finance itself rather than the inflated value of liquidity mining.
+- Value of ALLINX Finance comes from the products that help customers achieve profitable growth in an era of heightened customer expectations and nontraditional market entrants.
+- Make speculator’s returns low and long-term investor’s returns high.
 
  Strategy
- - 18% of DEX transaction fees will be used to buy back $INX. The creator of DEX trading pairs can customize transaction fees up to 5%. The creator of a trading pair can get 2% of the transaction fees of the trading pair.
- - 40% of yield farming revenue will be used to buy back $INX.
- - Using IDO module to launch a Dapp project consumes 10,000 $INX.
- - 20% of aggregate transaction revenue will be used to buy back $INX.
- - Gas of INX Chain is $INX.
- - Early withdrawal mined $INX will be charged additional tax, which will be used for eco-system incentive. (details are not decided yet).
- - Withdrawal $INX need to pay tax which will be used to buy back $INX (details are not decided yet).
+- 18% of DEX transaction fees will be used to buy back $INX. The creator of DEX trading pairs can customize transaction fees up to 5%. The creator of a trading pair can get 2% of the transaction fees of the trading pair.
+- 40% of yield farming revenue will be used to buy back $INX.
+- Using IDO module to launch a Dapp project consumes 10,000 $INX.
+- 20% of aggregate transaction revenue will be used to buy back $INX.
+- Gas of INX Chain is $INX.
+- Early withdrawal mined $INX will be charged additional tax, which will be used for eco-system incentive.
+- Withdrawal $INX need to pay taxes which will be used to buy back $INX.
+
+Note: Parameters will be adjusted as the project progresses
 
 ## Development Plan:
 1. Launch ALLINX Finance platform with DEX, yield farming, lending, and IDO, bringing sustained profit to the ALLINX project. IDO is a customized DeFi APP toolkit developed by the ALLINX team to let users launch a DeFi project without coding.
