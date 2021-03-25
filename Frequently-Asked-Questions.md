@@ -44,7 +44,7 @@ ALLINX Finance (INX)”Referral” is a reward program used for referring people
 - X3 = 3% * X, this is the commission to Bob.
 - X4 = 5% * X, this is the Gov fund. (5% of the $INX is for gov fund, simultaneously releasing with mining).
 
-Note:
+Note:  
 a) Peter can only get X1, not X2, X3, X4.  
 b) X2 and X3 without recipients will be destroyed directly.  
 c) For ease of understanding, Peter only sees his own mined $INX X1 in ALLINX.  
