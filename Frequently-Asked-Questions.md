@@ -45,9 +45,9 @@ ALLINX Finance (INX)”Referral” is a reward program used for referring people
 - X4 = 5% * X, this is the Gov fund. (5% of the $INX is for gov fund, simultaneously releasing with mining).
 
 Note:
-a) Peter can only get X1, not X2, X3, X4.
-b) X2 and X3 without recipients will be destroyed directly.
-c) For ease of understanding, Peter only sees his own mined $INX X1 in ALLINX.
+a) Peter can only get X1, not X2, X3, X4.  
+b) X2 and X3 without recipients will be destroyed directly.  
+c) For ease of understanding, Peter only sees his own mined $INX X1 in ALLINX.  
 
 ## What is the IDO module of ALLINX?
 DeFi provides a more convenient financing way for entrepreneurs, but it takes an experienced technical team to launch a DeFi project. We deliver IDO module to reduce entrepreneurs' early investment, allowing users to launch their own DeFi project by clicking around on the web page. IDO solves team's technology cost investment in the early stage and accelerates the eco-system growth of ALLINX. In the later stage, we will also add the "algorithm stable coin" module to IDO.  
