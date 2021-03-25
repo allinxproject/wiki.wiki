@@ -35,20 +35,19 @@ Professional security companies will audit our financial products (smart contrac
 
 
 ## How does ALLINX Finance Referral work?
-ALLINX Finance (INX)"Referral" is a reward program for referring people to INX.
-If ALLINX Finance is regarded as a mutual fund, then our products need brokers. Referral rewards can be regarded as rewards for brokers. We use an example to explain how Referral rewards work:  
-1. To become a broker, you first need to spend BNB to buy your broker  link in the "Referral" tab through INX Dapp. In our example, we define the sales link as "broker-link."  
-2. Bob thinks the ALLIUNX product is good and recommends it to Alice. If Alice uses Bob's "sales-link" to do on-chain operations at the ALLINX platform, Alice's wallet address is linked to Bob's Level 1 user. If Alice successfully recommends his friend Peter to use the ALLINX product, Peter's wallet address is linked to Bob's Level 2 user.
+ALLINX Finance (INX)”Referral” is a reward program used for referring people to INX. If ALLINX Finance is regarded as a mutual fund, then our products need brokers. Referral rewards can be regarded as rewards for brokers. We use an example to explain how Referral rewards work:
+1. To become a broker, you first need to spend BNB to buy your broker link in the “Referral” tab through INX Dapp. In our example, we define the sales link as “broker-link.”
+2. Broker Bob thinks the ALLIUNX product is good and recommends it to Customer Alice. If Alice uses Bob’s “sales-link” to do on-chain operations at the ALLINX platform, Alice’s wallet address is linked to Bob’s Level 1 user. If Alice successfully recommends her friend Customer Peter to use the ALLINX product, Peter’s wallet address is linked to Bob’s Level 2 user.
 3. If Peter stakes BNB to mine $INX in ALLIUNX, assuming that the amount of $INX mined by Peter is X, then X is divided into four parts: X1, X2, X3, and X4
 - X1 = 85% * X, this is the $INX that Peter will get.
 - X2 = 7% * X, this is the commission to Alice.
 - X3 = 3% * X, this is the commission to Bob.
-- X4 = 5% * X, this is the Gov fund. (5% of the $INX is for Gov fund, simultaneously releasing with mining). 
- 
-Note:  
-(a) Peter can only get X1, not X2, X3, X4.  
-(b) X2 and X3 without recipients will be destroyed directly.  
-(c) For ease of understanding, Peter only sees his own mined $INX X1 in ALLINX.  
+- X4 = 5% * X, this is the Gov fund. (5% of the $INX is for gov fund, simultaneously releasing with mining).
+
+Note:
+a) Peter can only get X1, not X2, X3, X4.
+b) X2 and X3 without recipients will be destroyed directly.
+c) For ease of understanding, Peter only sees his own mined $INX X1 in ALLINX.
 
 ## What is the IDO module of ALLINX?
 DeFi provides a more convenient financing way for entrepreneurs, but it takes an experienced technical team to launch a DeFi project. We deliver IDO module to reduce entrepreneurs' early investment, allowing users to launch their own DeFi project by clicking around on the web page. IDO solves team's technology cost investment in the early stage and accelerates the eco-system growth of ALLINX. In the later stage, we will also add the "algorithm stable coin" module to IDO.  
