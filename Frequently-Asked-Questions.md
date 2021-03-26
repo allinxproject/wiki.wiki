@@ -1,4 +1,4 @@
-![](https://images-ext-2.discordapp.net/external/2ZWqWKxp98SxPzQrNKi9jEV7sB5a6APYNjVmOkxzpoA/https/media.discordapp.net/attachments/815927839572099085/824844223916408912/web-logo.png)
+![](https://media.discordapp.net/attachments/815927839572099085/824844223916408912/web-logo.png)
 
 ## Index
 
