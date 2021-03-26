@@ -90,3 +90,9 @@ ALLINX is a DeFi platform that is an integration of 5 independent projects, all 
 Considering that INX's goal is to become the best DeFi platform on BSC, we decided to temporarily lock the tokens that should have been distributed (9% for seed investors, 1% for initial liquidity). In the future, we will inform the community in advance of how to use these locked tokens according to the project's progress. Please check [$INX Token Premine Wallet Information](https://github.com/allinxproject/wiki/wiki/$INX-Token---Premine-Wallet-Information) for wallet information.
 The 260-week emission schedule and the decision to temporarily lock in tokens represent our determination to complete the project's goals through hard work and give community supporters confidence. Our commitments will be shown to the community in the blockchain industry through products and information on the chain.
 
+
+## Where Can I find the Vaults Strategy?
+https://stats.allinx.io/  
+
+
+
