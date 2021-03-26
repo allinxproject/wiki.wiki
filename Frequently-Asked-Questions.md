@@ -13,6 +13,7 @@
 * [When will ALLINX's Vaults profits be distributed?](#when-will-allinxs-vaults-profits-be-distributed)
 * [What is deposit and withdrawal tax?](#what-is-deposit-and-withdrawal-tax)
 * [How is $INX distributed?](#how-is-inx-distributed)
+* [Where Can I find the Vaults Strategy?](#how-is-inx-distributed)
 
 
 ## What is the background of TYCO company?
