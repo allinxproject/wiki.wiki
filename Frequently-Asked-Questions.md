@@ -98,7 +98,3 @@ The 260-week emission schedule and the decision to temporarily lock in tokens re
 https://stats.allinx.io/  
 
 
-
-![](https://cdn-images-1.medium.com/max/2560/1*4L3QqxTc3PHjV2owfmK14g.jpeg)
-
-
