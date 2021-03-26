@@ -13,7 +13,7 @@
 * [When will ALLINX's Vaults profits be distributed?](#when-will-allinxs-vaults-profits-be-distributed)
 * [What is deposit and withdrawal tax?](#what-is-deposit-and-withdrawal-tax)
 * [How is $INX distributed?](#how-is-inx-distributed)
-* [Where Can I find the Vaults Strategy?](#where-can-i-find-the-vaults-strategy)
+* [Where Can I Find the Vaults Strategy?](#where-can-i-find-the-vaults-strategy)
 
 
 ## What is the background of TYCO company?
@@ -92,7 +92,7 @@ Considering that INX's goal is to become the best DeFi platform on BSC, we decid
 The 260-week emission schedule and the decision to temporarily lock in tokens represent our determination to complete the project's goals through hard work and give community supporters confidence. Our commitments will be shown to the community in the blockchain industry through products and information on the chain.
 
 
-## Where Can I find the Vaults Strategy?
+## Where Can I Find the Vaults Strategy?
 https://stats.allinx.io/  
 
 
