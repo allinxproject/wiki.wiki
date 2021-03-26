@@ -1,3 +1,5 @@
+![](https://cdn-images-1.medium.com/max/2560/1*4L3QqxTc3PHjV2owfmK14g.jpeg)
+
 ## Index
 
 * [What is the background of TYCO company?](#what-is-the-background-of-tyco-company)
