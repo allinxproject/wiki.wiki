@@ -74,6 +74,10 @@ Regarding security, The Kanga wallet's recovery phase is stored in the user's lo
 
 ## When will ALLINX's Vaults profits be distributed?
 ALLINX Vaults are pools of funds following certain strategies, which attempt to provide passive income streams through competitive yield farming strategies. We can think of each pool as a mutual fund. Each pool (mutual fund) in ALLINX Vaults has a fund manager responsible for farming strategy and profits. INX is consistent with industry practice, and profit distribution takes about 7–10 days.  
+
+Let's take an example:
+1. Assuming that Bob deposits 1 $USDC to the USDC pool at INX vaults, the smart contract will send Bob $iUSDC based on the current exchange ratio of $USDC and $iUSDC. For ease of understanding, we assume that when Bob deposits 1 $USDC, 1 $USDC = 1 $iUSDC. Therefore, Bob will get 1 $iUSDC.  
+2. After ten days of Yield Farming, we earn profit. Let's assume that the smart contract makes 1 $USDC = 0.5 $iUSDC based on the profit data so that Bob can exchange his 1 $iUSDC for 2 $USDC.  
  
 ## What is deposit and withdrawal tax?
 1. If you have deposited crypto assets in Vaults, the fee/tax for early withdrawal within 24 hours is 10%. The purpose is to prevent hackers from attacking. Let's take an example: Bob deposits 10,000 USDT at 08:00 on January 1st. If Bob withdraws before 08:00 on January 2nd, Bob needs to pay 10% tax and only get back $9,000. Suppose Bob deposits 8000 USDT at 08:00 on January 1st. And deposits 2000 USDT at 20:00 on January 1st; if Bob withdraws before 20:00 on January 2nd, he needs to pay 10% tax and only get back $9000. Therefore, the 24-hour time limit is calculated from the last time Bob made a deposit.
