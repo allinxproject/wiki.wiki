@@ -19,7 +19,7 @@
 
 
 ## What is the background of TYCO company?
-TYCO (TYCO FINTECH TECHNOLOGY PTY LTD) is a financial company focusing on crypto-assets investment jointly established in Australia by four fund managers and a group of IT gurus in 2016. The annualized return rate of traditional fund products can reach 8%-12%, while crypto-assets’ annualized return rate can reach 20%-60%. Therefore, Helping customers achieve wealth growth by providing them with the crypto-assets product is TYCO's mission.
+TYCO (TYCO FINTECH TECHNOLOGY PTY LTD) is a financial company focusing on crypto-assets investment jointly established in Australia by four fund managers and a group of IT gurus in 2016. The annualized return rate of traditional fund products can reach 8%-12%, while crypto-assets’ annualized return rate can reach 20%-60%. TYCO is in the business of helping customers achieve wealth growth by providing them with safe and well managed crypto-assets.  
 
 ## What is the difference between ALLINX and other DeFi projects?
 We have a deep understanding of the financial logic and technical logic of DeFi. ALLINX is a comprehensive crypto-assets investment and wealth management platform integrating various high-quality DeFi products and technologies. The core competitiveness of ALLINX is to keep up with industry trends and continue to provide stable and high-yield financial products. ALLINX is the best DeFi aggregator.
