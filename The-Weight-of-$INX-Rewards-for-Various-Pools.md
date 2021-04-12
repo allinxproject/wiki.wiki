@@ -107,6 +107,8 @@ For $INX Emission Table, please check [Liquidity Mining Emission Table](https://
 |       i1INCH		|       0x109A020facecf7Ed8233CB8E6d844E25b572ADd6		|       0.50%	|       
 
 ### WEEK 6
+|	Pair_Name	|	Pool_Address	|	Reward_Rates	|
+|	---	|	---	|	---	|
 |	iETH		|	0xC19694B9B20110994a3ADfC9A9FED55C4BAa1732	|	3.70% |	
 |	iBTCB		|	0x58D26B35C65cC2CeFb3c00B41319537cF941A528	|	1.10% |
 |	iBUSD-T		|	0xC619797C008298c1A0A30333D47B73E6dCFFA1ea	|	2.60% |
@@ -131,7 +133,7 @@ For $INX Emission Table, please check [Liquidity Mining Emission Table](https://
 |	iWBNB-BUSD CLP	|	0x4de5B3a816Addf1128F3B7012eAC82c55C783d59	|	0.80% |
 |	iBNB-BTC CLP	|	0x546e838D920d1D115aBDce6AF529BE996Dee1F6e	|	4.00% |
 |	iETH-BTC MLP	|	0xA1728Af7b1aE3E4B44D78832343a0caA09326835	|	0.50% |
-|	INX-IBNB		|	0x7DacD35Ba66510D619cd842E6427dDeFb37D7D78	|	27.16% |
+|	INX-iBNB		|	0x7DacD35Ba66510D619cd842E6427dDeFb37D7D78	|	27.16% |
 |	INXC(Destroyed)	|	0x7B00e885446Be569208BF81997F232C2E5F34E91	|	30.00% |
 
 
