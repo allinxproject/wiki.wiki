@@ -23,7 +23,7 @@ ALLINX Finance (INX) is a DeFi platform that is an integration of 5 independent 
 
 
 
- - INX L2 Chian online, unlock 15%  ->  **Wallet F**  
+ - INX L2 chain online, unlock 15%  ->  **Wallet F**  
 
  - 30% for Vaults and liquidity provider (260 weeks for 350M $INX, please check [Liquidity Mining Emission Table](https://github.com/allinxproject/wiki/wiki/Liquidity-Mining-Emission-Table) for more information)
 
