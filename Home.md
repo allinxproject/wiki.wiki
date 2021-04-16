@@ -20,14 +20,14 @@ $INX is the governance token for all ALLINX Finance products. The max supply of 
 - Valuts v2, lending and crowdpooling online, unlock 15%
 - Multi-chain wallet online, unlock 10% (Destroyed, We decided to destroy 10% of the $INX tokens belonging to the wallet project. The wallet project will use the IDO tool kit to issue new governance tokens.)
 - Cross-chain aggregate transaction online, unlock 10%
-- INX L2 Chian online, unlock 15%
+- INX L2 chain online, unlock 15%
 - 30% for Vaults and liquidity provider (260 weeks for 350M $INX, please check Liquidity Mining Emission Table for more information)
 
 Note: 
 1. Gov Fund includes project development and operation cost.
 2. Locked $INX token will be destroyed if the project doesn't meet the unlock requirement.
-3. Once $INX unlocked, project team will inform community the details.
-4. Considering "30% for Vaults and liquidity provider", 30% will be higher once $INX token unlocked.
+3. 3. Once $INX is unlocked, the project team will inform community of the details.
+4. Considering "30% for Vaults and liquidity provider", 30% will be higher once $INX token is unlocked.
 
 For premine wallet address:  
 Check $INX Token - Premine Wallet Information for details: https://github.com/allinxproject/wiki/wiki/%24INX-Token---Premine-Wallet-Information  
@@ -44,18 +44,18 @@ Check the emission table for details: https://github.com/allinxproject/wiki/wiki
  Strategy
 - 18% of DEX transaction fees will be used to buy back $INX. The creator of DEX trading pairs can customize transaction fees up to 5%. The creator of a trading pair can get 2% of the transaction fees of the trading pair.
 - 40% of yield farming revenue will be used to buy back $INX.
-- Using IDO module to launch a Dapp project consumes 10,000 $INX.
+- 10,000 $INX will be consumed to launch a Dapp project by using IDO module.
 - 20% of aggregate transaction revenue will be used to buy back $INX.
 - Gas of INX Chain is $INX.
 - Early withdrawal mined $INX will be charged additional tax, which will be used for eco-system incentive.
-- Withdrawal $INX need to pay taxes which will be used to buy back $INX.
+- Withdrawal of $INX is involved in taxes, which will be used to buy back $INX.  
 
-Note: Parameters will be adjusted as the project progresses
+Note: Parameters will be adjusted as the project progresses.
 
 ## Development Plan:
 1. Using the ALLINX Finance platform with DEX, yield farming, lending, and IDO will permit sustained profits to the investor. IDO is a customized DeFi APP toolkit developed by the ALLINX team to let users launch a DeFi project without coding.
-2. Release Kangaroo decentralized multi-chain wallet. Supports many of the most popular public chains and tokens. New public chains such as HECO, BSC, and OKT, which have many community users, are in the process of being integrated. The wallet will have the flash loan, wealth management, aggregate transactions, and other financial products in the future. 
-3. Complete aggregate transaction development. Automatically aggregate DEX on ETH, BSC, HECO, OKT, and SOL chains to provide the best transaction price and slippage.
+2. Kangaroo decentralized multi-chain wallet will be released to support many popular public chains and tokens. New public chains such as HECO, BSC, and OKT, which have many community users, are in the process of being integrated. The wallet will have the flash loan, wealth management, aggregate transactions, and other financial products in the future. 
+3. The aggregate transaction development will be completed. DEX on ETH, BSC, HECO, OKT, and SOL chains are automatically aggregated to provide the best transaction price and slippage.
 4. Deliver INX Chain. INX Chain is ETH Layer 2 solution, providing a more decentralized and robust network framework. Cross-chain capability with ETH, BSC, HECO, OKT is realized through the isomorphic cross-chain method and be natively integrated into the Kangaroo wallet. Kangaroo will serve as an entrance to connect DEX, aggregate transactions, machine gun pools, and various cross-chain transactions in terms of user experience. INX Chain mainly solves the following problems:
 - Decentralization is the foundation of security. BSC and HECO's DPoS consensus model is too centralized and not open enough.
 - The databases of ETH 2.0 projects occupy too much disk space for a user to run full nodes.
