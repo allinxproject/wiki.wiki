@@ -28,11 +28,11 @@ We have a deep understanding of the financial and technical logic of DeFi. ALLIN
 Compared with traditional financial products, DeFi products have transparent data and free access to funds. The TYCO way is to gain customer trust. Therefore, by continuing to provide customers with stable wealth management products and by helping customers achieve wealth growth, we have coined the phrase: "Talk is cheap. Show customers the product."  
 
 ## How to ensure the security of assets on the ALLINX platform?
-Industry standard professional security companies will audit our financial products (smart contracts). In addition, our security department are experienced experts in the industry. TYCO will provide insurance products such as the Cover Protocol to reduce losses in extreme situations. Ensuring asset safety is continuous work, and TYCO has invested heavily in this area. If you have some knowledge of security technology, you can understand that the following design principles are far more secure than other contractual deployment scenarios:  
-1.Adopt multiple rules to deny smart contract access.  
-2.Newly minted token can only be traded from the next block.  
-3.Earn permission is only for administrators.  
-4.Withdrawing funds in 24 hours will be charged 10% tax.  
+Industry standard professional security companies will audit our financial products (smart contracts). In addition, our security department consists of many experienced experts in the industry. TYCO will provide insurance products such as the Cover Protocol to reduce losses in extreme situations. Ensuring asset safety is continuous work, and TYCO has invested heavily in this area. If you have some knowledge of security technology, you can understand that the following design principles are far more secure than other contractual deployment scenarios:  
+1.Multiple rules are used to deny smart contract access;   
+2.Newly minted token can only be traded from the next block;  
+3.Earn permission is only for administrators. ;
+4.10% tax will be charged for withdrawing funds within 24 hours;  
 5.Strategic contracts strictly control permissions and slippage.  
 
 ## How does ALLINX Finance Referral work?
@@ -64,13 +64,13 @@ We encourage trading at INX DEX. For trading pairs with more than 1,000 active u
 If you think of ALLINX as a fund company, then $INX is the company's stock. If ALLINX wealth management products continue to achieve wealth growth for customers, then the value of $INX will grow through a reasonably set economic model. $INX is a long-term investment product, not a short-term arbitrage tool. Customers and ecosystem participants can get $INX. In summary, the ALLINX platform's financial products are the core of the project, and $INX is a successful accessory of the ALLINX platform.  
 
 ## How to prevent $INX from being manipulated?
-All the distribution and transactions of $INX records are available on the chain. In terms of mechanism, we will use some strategies to control short-term malicious market manipulation. For example, we set a high tax on mine and sell behavior, and we will use the mine and sell tax to incentivize the ecology. Later, we will enable the $INX withdrawal tax, and customers can withdraw the $INX only after paying the withdrawal tax. For example, if customers want to withdraw 10 $INX, they need to pay USDC equal to the value of 5 $INX. The withdrawal tax will be put into the repurchase funds pool. Under certain conditions, the repurchase mechanism will be triggered, and the funds will buy back $INX.  
+All the distribution and transaction records of $INX are available on the chain. In terms of mechanism, we will use some strategies to control short-term malicious market manipulation. For example, we set a high tax on mine and sell behavior, and we will use the mine and sell tax to incentivize the ecology. Later, we will enable the $INX withdrawal tax, and customers can withdraw the $INX only after paying the withdrawal tax. For example, if customers want to withdraw 10 $INX, they need to pay USDC equal to the value of 5 $INX. The withdrawal tax will be put into the repurchase funds pool. Under certain conditions, the repurchase mechanism will be triggered, and the funds will be used to buy back $INX.  
 
 ## Why does ALLINX platform develop wallet and L2 solution?
-We have a large professional technical team. Our main purpose to develop wallet and L2 solution is to increase financial returns, expand financial products, lower customer investment barriers, and provide customers with a better one-stop wealthy management experience.  
+We have a large professional technical team. We develop wallet and L2 solution for the purposes of increasing financial returns, expanding financial products, lowering customer investment barriers and providing customers with a better one-stop wealth management experience.  
 From the view of TYCO, we hope that the DeFi-driven solutions provided by INX will address all the needs of users, including wallets. Therefore, Kanga Wallet is of great strategic significance to the INX project.  
 We designed many valuable functions for Kanga, including real-time DeFi cryptocurrency prices, ERC20 and BEP20 aggregated transactions, Yield Farming, DApp browser, etc.  
-Regarding security, The Kanga wallet's recovery phase is stored in the user's local device, so it is very safe. However, please be sure to back up your recovery phase. No one can restore your wallet for you.  
+Regarding security, The Kanga wallet's recovery phase is stored in the user's local device, so it is very safe. However, please be sure to back up your recovery phase. No one can restore your wallet without your permission.  
 
 
 ## When will ALLINX's Vaults profits be distributed?
@@ -81,8 +81,8 @@ Let's take an example:
 
  
 ## What is deposit and withdrawal tax?  
-1.If you have deposited crypto assets in Vaults, the fee/tax for early withdrawal within 24 hours is 10%. The purpose is to prevent hackers from attacking. Let's take an example: Bob deposits 10,000 USDT at 08:00 on January 1st. If Bob withdraws before 08:00 on January 2nd, Bob needs to pay 10% tax and only get back $9,000. Suppose Bob deposits 8000 USDT at 08:00 on January 1st. And deposits 2000 USDT at 20:00 on January 1st; if Bob withdraws before 20:00 on January 2nd, he needs to pay 10% tax and only get back $9000. Therefore, the 24-hour time limit is calculated from the last time Bob made a deposit.    
-2.If you early withdraw mined $INX, you need to pay 70% tax. This is mainly to prevent malicious "mine and sell." The current limit time is 7 days. Let's take an example. If Bob stakes the LP token at 08:00 on January 1st, he will receive $INX from that moment, and 7 days mechanism is triggered. If Bob withdraws $INX before 08:00 on January 8th, he will pay 70% tax. If Bob withdraws $INX at 08:00 on January 11, there will be no 70% withdrawal tax. After the withdrawal, the time will be reset. That is, if Bob Withdraws $INX before 08:00 on January 18, he will pay 70% tax. Please note that regardless of whether it is a stake or withdrawal operation, the system will always reset the "7-day" timer.  
+1.If you have deposited crypto assets in Vaults, the fee/tax for early withdrawal within 24 hours is 10%. The purpose is to prevent hackers from attacking. Let's take an example: Bob deposits 10,000 USDT at 08:00 on January 1st. If Bob withdraws before 08:00 on January 2nd, Bob needs to pay 10% tax and only get back $9,000. Supposing that Bob deposits 8000 USDT at 08:00 on January 1st and further deposits 2000 USDT at 20:00 on January 1st, if Bob withdraws before 20:00 on January 2nd, he needs to pay 10% tax and only get back $9000. Therefore, the 24-hour time limit is calculated from the last time Bob made a deposit.    
+2.If you early withdraw mined $INX, you need to pay 70% tax. This is mainly to prevent malicious "mine and sell." The current limit time is 7 days. Let's take an example. If Bob stakes the LP token at 08:00 on January 1st, he will receive $INX from that moment, and 7 days mechanism is triggered. If Bob withdraws $INX before 08:00 on January 8th, he will pay 70% tax. If Bob withdraws $INX at 08:00 on January 11, there will be no 70% withdrawal tax. After the withdrawal, the time will be reset. That is, if Bob withdraws $INX before 08:00 on January 18, he will pay 70% tax. Please note that regardless of whether it is a stake or withdrawal operation, the system will always reset the "7-day" timer.  
 
 
 ## How is $INX distributed?
@@ -100,7 +100,7 @@ ALLINX is a DeFi platform that is an integration of 5 independent projects, all 
 
   
  
-Considering that INX's goal is to become the best DeFi platform on BSC, we decided to temporarily lock the tokens that should have been distributed (9% for seed investors, 1% for initial liquidity). In the future, we will inform the community in advance of how to use these locked tokens according to the project's progress. Please check $INX Token Premine Wallet Information for wallet information. The 260-week emission schedule and the decision to temporarily lock in tokens represent our determination to complete the project's goals through hard work and give community supporters confidence. Our commitments will be shown to the community in the blockchain industry through products and information on the chain.  
+Considering that INX's goal is to become the best DeFi platform on BSC, we decided to temporarily lock the tokens that should have been distributed (9% for seed investors, 1% for initial liquidity). In the future, we will inform the community in advance of how to use these locked tokens based on the project progress. Please check $INX Token Premine Wallet Information for wallet information. The 260-week emission schedule and the decision to temporarily lock in tokens represent our determination to complete the project's goals through hard work and give community supporters confidence. Our commitments will be shown to the community in the blockchain industry through products and information on the chain.  
 
 
 ## Where can I find the vaults strategy?
