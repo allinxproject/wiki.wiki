@@ -9,6 +9,7 @@
 |	Router	        |	0x70756620ab567B57335f29d372297a0832ea462C	|
 |	StakingRewardsFactory	|	0x644Cdf79b21Dd052966a6170259E396F2AE33613	|
 |	Controller	|	0xb06baDE8d55e0be6E235674527299b73dCdE1552	|
+|	ROO	|	0xe3C5b3718dE8979106E71B75b11A1AA8D2ADA7a6	|
 
 
 |	Token_Name	|	Token_Address	|	iVault_Address	|	Strategy_Address	|
