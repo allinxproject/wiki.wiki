@@ -60,3 +60,6 @@ Note: Parameters will be adjusted as the project progresses.
 - Decentralization is the foundation of security. BSC and HECO's DPoS consensus model is too centralized and not open enough.
 - The databases of ETH 2.0 projects occupy too much disk space for a user to run full nodes.
 - ETH2.0 transaction sequence can be controlled by miners or nodes for malicious DeFi arbitrage.
+
+![](https://media.discordapp.net/attachments/815920721422319656/824919719046807592/M19229_i0MxNmqpaWfp81zcxSJy7aGd1SwxMA4zpvcmyLD7Eb66Z0wwFizv2.jpg?width=911&height=540
+)
