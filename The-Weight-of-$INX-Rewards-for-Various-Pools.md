@@ -210,7 +210,7 @@ For $INX Emission Table, please check [Liquidity Mining Emission Table](https://
 | FIL	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|8%| 10%| 
 | BTCB	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|15%| 18.2%| 
 vETH	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|5%| 6.5%| 
-INX Emission Amount 	| 	| 		 | | 
+INX Emission Amount 	| 	| 		412951.36 INX| 412951.36 INX| 
 
 ### WEEK 9
 ### Vaults
