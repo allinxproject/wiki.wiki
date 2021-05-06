@@ -32,6 +32,7 @@
 |	BTCB-ETH		|	0x577d005912C49B1679B4c21E334FdB650E92C077	|	0xb3186127fCb2E7752F680bD256525E24c8D5dC22	|	0xB84B591dE9CBEDb2CbC5E5e6444b92176aF59b64|	
 
 
+## iToken_Info
 
 |	iToken_Name	|	iToken_Address	|	iToken_Pool_Address	|
 |	---	        |	---	        |	---	                |
@@ -63,6 +64,7 @@
 |	INXC (Destroyed)	|	0x67eCA50f6A8635C9f580172EA6e22b67Fb1F9892	|	0x7B00e885446Be569208BF81997F232C2E5F34E91 |	
 |	INXC-SmartFarm	|	0xbaa58041ad744b36aba307041028a970ce705558	|	0x52250DF1BDA9Aa7cc78df0232aaBd3F620b47871 |	
 
+## SmartFarm_Token_Info
 
 |	SmartFarm_Token_Name	|	SmartFarm_Token_Address	|	SmartFarm_Token_Pool_Address	|
 |	---	        |	---	        |	---	                |
