@@ -246,7 +246,7 @@ INX Emission Amount 	| 	| 		412951.36 INX| 412951.36 INX|
 
 ### SmartFarm_Token_Info
 |	Name	|	Addrss/Contract	|	Reward-2021.05.08	|Reward-2021.05.05	|Reward-2021.05.02	|
-|	---	        |	---	        |	---	                | ---	                |
+|	---	        |	---	       |	---	 |	---	                | ---	                |
 | BNB	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|50.5%|52.5%| 52.5%| 
 | USDT	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|7.0%|7%| 7%| 
 | BUSD 	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|5.1%|6%| 6%| 
