@@ -302,7 +302,7 @@ INX Emission Amount | | 	360000 INX 	|400000 INX | 410000 INX|
 | FIL	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|3.00%|3.00%| 5.00%| 
 | BTCB	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|26.70%|26.70%| 22.70%| 
 vETH	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|7.00%|7.00%| 9.00%| 
-INX Emission Amount | | 	 INX 	| 350000 INX | 350000  INX| 
+INX Emission Amount | | 	350000 INX 	| 350000 INX | 350000  INX| 
 
 
 
