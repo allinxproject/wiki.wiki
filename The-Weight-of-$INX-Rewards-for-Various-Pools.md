@@ -353,5 +353,52 @@ INX Emission Amount | | 	 INX 	| 350000 INX | 350000 INX|
 
 
 
+### WEEK 12
+### Vaults
+|	Pair_Name	|	Pool_Address	|	Reward_Rates	|
+|	---	|	---	|	---	|
+|	iETH		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.60% |	
+|	iBTCB		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.30% |
+|	iBUSD-T		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.20% |
+|	iUSDC		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.20% |
+|	iDOT		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
+|	iCake		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.30% |
+|	iLINK		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
+|	iWBNB		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.4% |
+|	INX/BUSD-T	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	2.00% |
+|	INX/BNB		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.40% |
+|	iBUSD		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.20% |
+|	INX		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	1.50% |
+|	iBNB-XVS CLP 	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
+|	iBNB-ADA CLP 	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
+|	iBNB-ALPHA CLP 	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
+|	BNB-USDT 	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
+|	ROO-ETH 	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.20% |
+|	FIL-INX         |	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	2.00% |
+|	ETH-INX		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
+|	iFIL		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
+|	1INCH		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
+|	iWBNB-BUSD CLP	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.50% |
+|	iBNB-BTC CLP	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
+|	iETH-BTC MLP	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
+|	INX-iBNB	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	9.80% |
+|	INXC(Destroyed)	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	51.20% |
+|	INX-BOXE |	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
+|	iDAI	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.20% |
+
+
+### SmartFarm_Token_Info
+|	Name	|	Addrss/Contract	|	Reward-2021.06.01	|Reward-2021.05.29	|Reward-2021.05.26	|
+|	---	        |	---	       |	---	 |	---	                | ---	                |
+| BNB	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| %| 
+| USDT	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| %| 
+| BUSD 	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| %| 
+| CAKE	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| %| 
+| DOT	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| %| 
+| FIL	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| %| 
+| BTCB	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| %| 
+vETH	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| %| 
+INX Emission Amount | | 	 INX 	|  INX |  INX| 
+
 
 
