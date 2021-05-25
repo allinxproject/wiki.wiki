@@ -5,7 +5,7 @@ For $INX Emission Table, please check [Liquidity Mining Emission Table](https://
 ### INDEX
 
 [WEEK 1](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-1) | [WEEK 2](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-2) | [WEEK 3](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-3) | [WEEK 4](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-4) | [WEEK 5](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-5) | [WEEK 6](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-6) | [WEEK 7](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-7) | [WEEK 8](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-8)  
-[WEEK 9](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-9) | [WEEK 10](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-10) | [WEEK 11](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-11)
+[WEEK 9](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-9) | [WEEK 10](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-10) | [WEEK 11](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-11) | [WEEK 12](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-12)
 
 
 ### WEEK 1
@@ -357,32 +357,32 @@ INX Emission Amount | | 	 INX 	| 350000 INX | 350000 INX|
 ### Vaults
 |	Pair_Name	|	Pool_Address	|	Reward_Rates	|
 |	---	|	---	|	---	|
-|	iETH		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.60% |	
-|	iBTCB		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.30% |
-|	iBUSD-T		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.20% |
-|	iUSDC		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.20% |
+|	iETH		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.20% |	
+|	iBTCB		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.15% |
+|	iBUSD-T		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.15% |
+|	iUSDC		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.15% |
 |	iDOT		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
-|	iCake		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.30% |
+|	iCake		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.15% |
 |	iLINK		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
-|	iWBNB		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.4% |
-|	INX/BUSD-T	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	2.00% |
-|	INX/BNB		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.40% |
-|	iBUSD		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.20% |
-|	INX		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	1.50% |
+|	iWBNB		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.20% |
+|	INX/BUSD-T	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	1.00% |
+|	INX/BNB		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.30% |
+|	iBUSD		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.10% |
+|	INX		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	1.20% |
 |	iBNB-XVS CLP 	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
 |	iBNB-ADA CLP 	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
 |	iBNB-ALPHA CLP 	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
 |	BNB-USDT 	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
-|	ROO-ETH 	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.20% |
-|	FIL-INX         |	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	2.00% |
+|	ROO-ETH 	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.15% |
+|	FIL-INX         |	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	1.00% |
 |	ETH-INX		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
 |	iFIL		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
 |	1INCH		|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
-|	iWBNB-BUSD CLP	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.50% |
+|	iWBNB-BUSD CLP	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.20% |
 |	iBNB-BTC CLP	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
 |	iETH-BTC MLP	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
-|	INX-iBNB	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	9.80% |
-|	INXC(Destroyed)	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	51.20% |
+|	INX-iBNB	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	6.00% |
+|	INXC(Destroyed)	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	75.35% |
 |	INX-BOXE |	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
 |	iDAI	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.20% |
 
