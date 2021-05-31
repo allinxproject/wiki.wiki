@@ -430,7 +430,7 @@ INX Emission Amount | | 	N/A	 INX 	|  N/A	INX |  180000 INX|
 |	iBNB-BTC CLP	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
 |	iETH-BTC MLP	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
 |	INX-iBNB	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	6.00% |
-|	INXC(Destroyed)	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	75.35% |
+|	INXC(Destroyed)	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	76.35% |
 |	INX-BOXE |	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.00% |
 |	iDAI	|	[A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#itoken_info)|	0.20% |
 
