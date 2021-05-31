@@ -5,7 +5,7 @@ For $INX Emission Table, please check [Liquidity Mining Emission Table](https://
 ### INDEX
 
 [WEEK 1](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-1) | [WEEK 2](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-2) | [WEEK 3](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-3) | [WEEK 4](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-4) | [WEEK 5](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-5) | [WEEK 6](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-6) | [WEEK 7](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-7) | [WEEK 8](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-8)  
-[WEEK 9](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-9) | [WEEK 10](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-10) | [WEEK 11](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-11) | [WEEK 12](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-12)
+[WEEK 9](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-9) | [WEEK 10](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-10) | [WEEK 11](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-11) | [WEEK 12](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-12)  | [WEEK 13](https://github.com/allinxproject/wiki/wiki/The-Weight-of-$INX-Rewards-for-Various-Pools#week-13)
 
 
 ### WEEK 1
@@ -438,14 +438,14 @@ INX Emission Amount | | 	N/A	 INX 	|  N/A	INX |  180000 INX|
 ### SmartFarm_Token_Info
 |	Name	|	Addrss/Contract	|	Reward-2021.06.07	|Reward-2021.06.04	|Reward-2021.06.01	|
 |	---	        |	---	       |	---	 |	---	                | ---	                |
-| BNB	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| 49.50%| 
-| USDT	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| 7.00%| 
-| BUSD 	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| 2.80%| 
-| CAKE	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| 2.70%| 
-| DOT	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| 1.30%| 
-| FIL	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| 3.00%| 
-| BTCB	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| 26.70%| 
-vETH	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| 7.00%| 
+| BNB	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| %| 
+| USDT	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| %| 
+| BUSD 	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| %| 
+| CAKE	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| %| 
+| DOT	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| %| 
+| FIL	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| %| 
+| BTCB	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| %| 
+vETH	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| %| 
 INX Emission Amount | | 	 INX 	|  INX |  180000 INX| 
 
 
