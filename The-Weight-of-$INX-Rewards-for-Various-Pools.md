@@ -438,14 +438,14 @@ INX Emission Amount | | 	N/A	 INX 	|  N/A	INX |  180000 INX|
 ### SmartFarm_Token_Info
 |	Name	|	Addrss/Contract	|	Reward-2021.06.07	|Reward-2021.06.04	|Reward-2021.06.01	|
 |	---	        |	---	       |	---	 |	---	                | ---	                |
-| BNB	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| 29.00%| 
-| USDT	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| 15.00%| 
-| BUSD 	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| 10.00%| 
-| CAKE	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| 15.00%| 
-| DOT	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| 5.00%| 
-| FIL	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| 15.00%| 
-| BTCB	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| 6.00%| 
-vETH	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|%| 5.00%| 
-INX Emission Amount | | 	 INX 	|  INX |  100000 INX| 
+| BNB	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|29.00%| 29.00%| 
+| USDT	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|15.00%| 15.00%| 
+| BUSD 	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|10.00%| 10.00%| 
+| CAKE	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|15.00%| 15.00%| 
+| DOT	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|5.00%| 5.00%| 
+| FIL	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|15.00%| 15.00%| 
+| BTCB	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|6.00%| 6.00%| 
+vETH	| [A/C Info](https://github.com/allinxproject/wiki/wiki/Contract-Information#smartfarm_token_info)|%|5.00%| 5.00%| 
+INX Emission Amount | | 	 INX 	| 70000 INX |  100000 INX| 
 
 
